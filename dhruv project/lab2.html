@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio | HITESH KUMAR</title>
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  color: #333;
+  text-align: center;
+}
+
+header {
+  background-color: #1848a0;
+  color: white;
+  padding: 1.5rem 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+nav {
+  margin-top: 0.5rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 400;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffcc00;
+}
+
+.section {
+  padding: 50px 20px;
+}
+
+.section h2 {
+  margin-bottom: 20px;
+  color: #1848a0;
+  font-size: 1.6rem;
+}
+
+img {
+  width: 150px;
+  border-radius: 50%;
+  margin: 20px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+p {
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  background: #ddd;
+  margin: 40px auto;
+  width: 80%;
+}
+
+table {
+  margin: 0 auto;
+  border-collapse: collapse;
+  width: 60%;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background: #1848a0;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #f1f4fb;
+}
+
+.project {
+  background: white;
+  width: 60%;
+  margin: 15px auto;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.project:hover {
+  transform: translateY(-5px);
+}
+
+form {
+  background: white;
+  width: 60%;
+  margin: 0 auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+button {
+  background: #1848a0;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  margin-top: 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #153a7f;
+}
+
+footer {
+  margin-top: 40px;
+  background: #1848a0;
+  color: white;
+  padding: 20px 0;
+}
+
+footer p {
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+#topBtn {
+  background: #ff00bf;
+  color: #1848a0;
+  font-weight: 600;
+  border-radius: 20px;
+  padding: 8px 18px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+#topBtn:hover {
+  background: #6d6aff;
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <img src = https://previews.123rf.com/images/yupiramos/yupiramos2002/yupiramos200212381/139678536-face-young-man-in-frame-circular-avatar-character-icon-vector-illustration-design.jpg alt="Profile Photo" width="150" height="150">
+    <p>Hello! My name is <strong>DHRUV TANWAR</strong>. I am learning web development and this is my first personal portfolio website.</p>
+  </section>
+
+  <hr>
+
+  <section id="skills" class="section">
+    <h2>My Skills</h2>
+    <table>
+      <tr>
+        <th>Skill</th>
+        <th>Level</th>
+      </tr>
+      <tr>
+        <td>HTML</td>
+        <td>Intermediate</td>
+      </tr>
+      <tr>
+        <td>CSS</td>
+        <td>Intermediate</td>
+      </tr>
+      <tr>
+        <td>JavaScript</td>
+        <td>Learning</td>
+      </tr>
+    </table>
+  </section>
+
+  <hr>
+
+  <section id="projects" class="section">
+    <h2>My Projects</h2>
+    <div class="project">
+      <h3>Project 1</h3>
+      <p>A simple HTML & CSS webpage showcasing layout and design basics.</p>
+      <img src="data:image/jpeg;base64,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" alt="Project 1 Screenshot">
+    </div>
+    <div class="project">
+      <h3>Project 2</h3>
+      <p>An improved mini project using advanced CSS styling and responsiveness.</p>
+      <img src="data:image/png;base64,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" alt="Project 2 Screenshot">
+
+    </div>
+  </section>
+
+  <hr>
+
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <form>
+      <label>Name:</label>
+      <input type="text" placeholder="Enter your name" required>
+
+      <label>Email:</label>
+      <input type="email" placeholder="Enter your email" required>
+
+      <label>Message:</label>
+      <textarea placeholder="Write your message" required></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <button id="topBtn">↑ Back to Top</button>
+    
+  </footer>
+
+  <script>
+    const topBtn = document.getElementById("topBtn");
+    topBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
+
+</body>
+</html>
